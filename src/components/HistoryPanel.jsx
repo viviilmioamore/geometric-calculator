@@ -13,8 +13,7 @@ const HistoryPanel = () => {
     setHistory(newHistory);
     localStorage.setItem('calcHistory', JSON.stringify(newHistory));
   };
-
-  // Ми будемо передавати цю функцію в Calculator.jsx
+  
   window.addCalcToHistory = addToHistory;
 
   return (
